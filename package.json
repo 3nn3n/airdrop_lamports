@@ -1,0 +1,15 @@
+{
+  "name": "Airdrop_Lamports",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "validator": "solana-test-validator"
+  },
+  "dependencies": {
+    "@solana/kit": "^5.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6"
+  }
+}
